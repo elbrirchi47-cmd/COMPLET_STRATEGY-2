@@ -1,0 +1,220 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src &#x27;self&#x27;; script-src &#x27;self&#x27; &#x27;sha256-szAQg+NcDiCMiaMWoGlbiOiJuURebVca6HKxp7sKWJI=&#x27;; script-src-attr &#x27;unsafe-inline&#x27;; style-src &#x27;self&#x27; &#x27;unsafe-inline&#x27;; img-src &#x27;self&#x27; data: blob: https:; font-src &#x27;self&#x27; data: https:; media-src &#x27;self&#x27; data: blob:; connect-src &#x27;self&#x27; https://api.binance.com wss://stream.binance.com:9443 https://mempool.space https://blockstream.info https://ethereum-rpc.publicnode.com https://open.er-api.com; worker-src &#x27;self&#x27; blob:; frame-src &#x27;none&#x27;; object-src &#x27;none&#x27;; base-uri &#x27;self&#x27;; form-action &#x27;self&#x27; https:; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="SPIN Global : catalogue d'offres, espace scouts, prospection commerciale et outils d'analyse. Paiements par prestataires externes ; aucun secret financier côté navigateur.">
+<meta name="theme-color" content="#071322">
+<meta property="og:type" content="website">
+<meta property="og:title" content="SPIN Global — Comptoir International">
+<meta property="og:description" content="Offres, partenaires et outils numériques réunis dans un même comptoir.">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:,"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SPIN Global — Comptoir International | Karim El Brirchi</title>
+<style>
+:root{color-scheme:light;--bg:#eef2f1;--card:#fff;--ink:#10262a;--mut:#56696c;--line:#cbd8d6;--acc:#00695c;--on:#fff;--bad:#b3261e}
+@media(prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#0d1a1d;--card:#15272b;--ink:#e6f0ee;--mut:#9db3b3;--line:#2b4247;--acc:#4fd1bd;--on:#06201c;--bad:#ff8a80}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 system-ui,sans-serif;padding:16px;max-width:1120px;margin:auto}
+h1{font-size:1.7rem;margin:8px 0}h2{font-size:1.1rem;margin:0 0 10px}
+section{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px;margin:14px 0;overflow-x:auto}
+button,select,input{font:inherit;padding:9px 12px;border-radius:7px;border:1px solid var(--line);background:var(--card);color:var(--ink);margin:3px 0;max-width:100%}
+button{background:var(--acc);color:var(--on);border:0;cursor:pointer}input{width:100%;box-sizing:border-box}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}td,th{padding:6px;border-bottom:1px solid var(--line);text-align:right}td:first-child,th:first-child{text-align:left}
+#eq{font-size:2.4rem;font-variant-numeric:tabular-nums}.m{color:var(--mut);font-size:.9rem}.bad{color:var(--bad)}svg{width:100%;height:110px}p{overflow-wrap:anywhere}
+#nav{position:sticky;top:0;z-index:6;background:var(--bg);display:flex;gap:6px;overflow-x:auto;height:64px;align-items:center;white-space:nowrap}#mods iframe{box-sizing:border-box}
+.sales-wrap{margin:18px 0 26px;color:var(--ink)}
+.sales-hero{position:relative;overflow:hidden;padding:28px 22px;border-radius:20px;border:1px solid rgba(81,171,192,.35);background:radial-gradient(circle at 85% 12%,rgba(36,186,202,.22),transparent 30%),radial-gradient(circle at 15% 100%,rgba(38,106,180,.25),transparent 32%),linear-gradient(135deg,#071322,#112b3d 58%,#0d3a3b);color:#eaf8ff}
+.sales-hero:after{content:"";position:absolute;inset:auto -12% -55% 40%;height:330px;border-radius:50%;border:1px solid rgba(136,220,226,.18);box-shadow:0 0 0 24px rgba(136,220,226,.035),0 0 0 52px rgba(136,220,226,.025),0 0 60px rgba(32,205,202,.15);pointer-events:none}
+.sales-eyebrow{font-size:.76rem;letter-spacing:.18em;text-transform:uppercase;color:#7fe4e1;font-weight:800}
+.sales-hero h1{max-width:780px;font-size:clamp(2rem,4vw,3.5rem);line-height:1.04;margin:12px 0}
+.sales-hero p{max-width:720px;color:#c0d8e6;font-size:1.04rem}
+.sales-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}
+.sales-actions a,.sales-actions button{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;border:1px solid rgba(128,217,225,.45);border-radius:10px;padding:11px 16px;background:#0e8a82;color:white;font-weight:750}
+.sales-actions a.secondary{background:rgba(255,255,255,.07);color:#eaf8ff}
+.sales-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:14px 0}
+.sales-card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;min-width:0}
+.sales-card h3{margin:0 0 7px;font-size:1.05rem}
+.sales-card p{color:var(--mut);margin:0 0 12px}
+.sales-card .status{font-size:.78rem;color:var(--mut);font-weight:700}
+.sales-card .buy{display:inline-block;text-decoration:none;background:var(--acc);color:white;padding:9px 13px;border-radius:9px;font-weight:700}
+.sales-card .buy[aria-disabled=true]{background:#78878a;cursor:not-allowed;pointer-events:none}
+.sales-section{margin-top:20px}
+.sales-section h2{font-size:1.35rem;margin:0 0 7px}
+.sales-sub{color:var(--mut);margin:0 0 14px}
+.sales-form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.sales-form label{display:flex;flex-direction:column;gap:5px;font-weight:650;font-size:.9rem}
+.sales-form .full{grid-column:1/-1}
+.sales-form input,.sales-form select,.sales-form textarea{width:100%;box-sizing:border-box;padding:10px 11px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);font:inherit}
+.sales-form textarea{min-height:110px;resize:vertical}
+.sales-form button{justify-self:start;margin-top:4px}
+.sales-small{font-size:.82rem;color:var(--mut)}
+.sales-grid .empty{grid-column:1/-1;border:1px dashed var(--line);background:rgba(127,145,145,.06);color:var(--mut)}
+.sales-foot{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-top:14px;padding-top:12px;border-top:1px solid var(--line);font-size:.86rem;color:var(--mut)}
+.sales-state{font-size:.9rem;color:var(--mut);min-height:1.3em}
+@media(max-width:760px){.sales-grid{grid-template-columns:1fr}.sales-form{grid-template-columns:1fr}.sales-hero{padding:22px 17px}}
+</style></head><body>
+<nav class="spin-nav" aria-label="Navigation principale"><a class="home" href="index.html">SPIN Global</a><a class="" href="#catalogue">Offres</a><a class="" href="#scouts">Espace Scouts</a><a class="" href="#paiements">Paiements</a><a class="" href="apps/p7iconnect.html">P7iconnect</a><a class="" href="apps/quantum-pro.html">Quantum Pro</a><a class="" href="apps/crypto-cal1.html">Crypto / Cal1</a><a class="" href="apps/aegis-277.html">AEGIS 277</a><a class="" href="apps/strategie-47.html">Stratégie 47</a><a class="" href="apps/trading-strategy-47.html">Terminal TS47</a></nav>
+<section class="sales-wrap" aria-label="Espace commercial SPIN Global">
+  <div class="sales-hero">
+    <div class="sales-eyebrow">SPIN GLOBAL · COMPTOIR INTERNATIONAL</div>
+    <h1>Des opportunités concrètes. Des échanges mieux organisés.</h1>
+    <p>Un espace pour présenter des offres, qualifier des opportunités, mettre en relation des partenaires et accéder aux outils SPIN. Les paiements passent par un prestataire externe ; aucune carte bancaire ni clé privée n'est stockée sur cette page.</p>
+    <div class="sales-actions"><a href="#catalogue">Découvrir les offres</a><a class="secondary" href="#scouts">Devenir scout partenaire</a><a class="secondary" href="#outils">Explorer les outils</a><a class="secondary" id="spin-whatsapp" hidden target="_blank" rel="noopener noreferrer">WhatsApp</a></div>
+  </div>
+  <div class="sales-grid" aria-label="Engagements de fonctionnement">
+    <article class="sales-card"><h3>Offres traçables</h3><p>Chaque annonce doit indiquer son vendeur, son prix, ses conditions et un lien de paiement officiel.</p><span class="status">Catalogue configurable</span></article>
+    <article class="sales-card"><h3>Réseau de scouts</h3><p>Qualification des contacts et opportunités. Les commissions doivent être établies par écrit avant toute mission.</p><span class="status">Candidature ouverte après configuration du contact</span></article>
+    <article class="sales-card"><h3>Paiement externe</h3><p>Stripe, PayPal ou autre prestataire héberge le paiement. Le site ne manipule aucune donnée de carte.</p><span class="status">Aucun paiement activé tant que les liens ne sont pas configurés</span></article>
+  </div>
+
+  <section class="sales-section" id="catalogue">
+    <h2>Catalogue des offres</h2>
+    <p class="sales-sub">Les offres visibles ici proviennent du fichier public <code>site-config.js</code>. Un lien de paiement n'est affiché que si tu l'as renseigné et activé.</p>
+    <div id="spin-offers" class="sales-grid"><article class="sales-card empty"><p>Chargement du catalogue…</p></article></div>
+  </section>
+
+  <section class="sales-section" id="scouts">
+    <h2>Espace scouts & apporteurs d'affaires</h2>
+    <p class="sales-sub">Présente une opportunité, un partenaire ou un contact commercial. Sur cette version statique, le formulaire ouvre un brouillon e-mail si une adresse est configurée ; sinon il copie le message pour envoi manuel. Il ne transmet rien à un serveur.</p>
+    <form class="sales-card sales-form" id="spin-lead-form">
+      <label>Nom / organisation<input name="name" autocomplete="name" required maxlength="100" placeholder="Votre nom ou structure"></label>
+      <label>E-mail de réponse<input name="email" type="email" autocomplete="email" required maxlength="160" placeholder="vous@exemple.fr"></label>
+      <label>Type de demande<select name="type"><option>Proposer une offre</option><option>Devenir scout / apporteur d'affaires</option><option>Présenter une opportunité</option><option>Demander une démonstration</option><option>Autre demande</option></select></label>
+      <label>Zone géographique<input name="zone" maxlength="100" placeholder="France, Europe, international"></label>
+      <label class="full">Détails de l'opportunité<textarea name="message" required maxlength="3000" placeholder="Décris le besoin, l'offre, le lien public et les conditions connues."></textarea></label>
+      <button type="submit">Préparer ma demande</button>
+      <p class="sales-state full" id="spin-lead-state" aria-live="polite"></p>
+    </form>
+  </section>
+
+  <section class="sales-section" id="paiements">
+    <h2>Paiements & confiance</h2>
+    <div class="sales-card">
+      <p><strong>Paiements :</strong> les ventes passent par les pages de paiement hébergées par le prestataire sélectionné. Ne saisis jamais de clé privée, seed phrase ou secret API dans le site.</p>
+      <p><strong>Avant d'ouvrir les ventes :</strong> renseigner l'identité du vendeur, les mentions légales, les CGV, les règles de livraison et de rétractation applicables, le médiateur de la consommation le cas échéant, l'adresse de contact et les liens de paiement.</p>
+      <p class="sales-small" id="spin-live-state">État commercial : configuration incomplète — aucun paiement n'est activé.</p>
+      <div class="sales-actions"><a class="secondary" href="mentions-legales.html">Mentions légales</a><a class="secondary" href="conditions-vente.html">Conditions de vente</a><a class="secondary" href="confidentialite.html">Confidentialité</a></div>
+    </div>
+  </section>
+
+  <section class="sales-section" id="outils">
+    <h2>Atelier SPIN</h2>
+    <p class="sales-sub">Les modules ci-dessous sont accessibles séparément. Les calculs de trading, soldes internes, récompenses de minage et chaînes locales sont des bancs d'essai, pas des comptes ou gains financiers.</p>
+    <div class="sales-grid">
+      <article class="sales-card"><h3>P7iconnect</h3><p>Simulation de stratégies, suivi de signaux et tests de flux.</p><a class="buy" href="apps/p7iconnect.html">Ouvrir P7iconnect</a></article>
+      <article class="sales-card"><h3>Quantum Pro</h3><p>Lecture de marché et laboratoire de stratégie. Aucun ordre d'exchange n'est envoyé.</p><a class="buy" href="apps/quantum-pro.html">Ouvrir Quantum Pro</a></article>
+      <article class="sales-card"><h3>Crypto / Cal1</h3><p>Comparaison de paramètres et calculs de scénarios de rendement simulés.</p><a class="buy" href="apps/crypto-cal1.html">Ouvrir Crypto / Cal1</a></article>
+      <article class="sales-card"><h3>AEGIS 277</h3><p>Planification locale, journal et maquettes d'organisation.</p><a class="buy" href="apps/aegis-277.html">Ouvrir AEGIS 277</a></article>
+      <article class="sales-card"><h3>Stratégie 47</h3><p>Catalogue de recherche, qualification et gestion locale de propositions.</p><a class="buy" href="apps/strategie-47.html">Ouvrir Stratégie 47</a></article>
+      <article class="sales-card"><h3>Terminal TS47</h3><p>Terminal de test ; chaîne et minage entièrement simulés.</p><a class="buy" href="apps/trading-strategy-47.html">Ouvrir Terminal TS47</a></article>
+    </div>
+  </section>
+  <div class="sales-foot"><span>SPIN Global · Projet attribué à Karim El Brirchi</span><span><a href="mentions-legales.html">Mentions</a> · <a href="confidentialite.html">Vie privée</a> · <a href="conditions-vente.html">CGV</a></span></div>
+</section>
+<h1>Laboratoire Comptoir</h1>
+<p class="m">Cours Binance en lecture seule. Trading fictif : aucun ordre n’est envoyé à un exchange. Le transfert ETH est réel, initié par MetaMask, sur Ethereum Mainnet uniquement, avec confirmation explicite.</p>
+<section><h2>Tableau de bord</h2>
+<div id="eq">…</div><div id="info" class="m">Chargement…</div>
+<svg viewBox="0 0 300 100" preserveAspectRatio="none"><polyline id="line" fill="none" stroke="var(--acc)" stroke-width="2" vector-effect="non-scaling-stroke"/></svg>
+<select id="pair"><option>BTCUSDT</option><option>ETHUSDT</option><option>SOLUSDT</option></select>
+<select id="strat"></select>
+<button id="run">Démarrer</button> <button id="reset">Remettre à 1000</button>
+<table id="trades"></table></section>
+<section><h2>Bibliothèque de stratégies</h2><p class="m">Test sur les 1000 dernières minutes, frais 0,1 % par ordre. Un bon résultat passé ne garantit rien.</p><table id="lib"></table></section>
+<section><h2>Encaisser et transférer (Ethereum)</h2>
+<button id="connect">Connecter le portefeuille</button><p id="acct" class="m">Non connecté</p>
+<button id="copy">Copier mon adresse pour encaisser</button>
+<input id="to" placeholder="Adresse du destinataire (0x…)"><input id="amt" inputmode="decimal" placeholder="Montant en ETH">
+<button id="send">Vérifier le transfert</button><p id="msg"></p></section>
+<section><h2>Annonces internationales</h2>
+<input id="url" placeholder="Adresse de votre site (https://…)">
+<select id="what"><option value="c">Annonce Comptoir</option><option value="s">Annonce Stratégie 47</option></select> <button id="gen">Nouvelle annonce</button> <button id="auto">Lancer le tirage auto</button>
+<p id="ad"></p><div id="share"></div></section>
+<section><h2>Mon compte</h2><p class="m">Ce fichier contient votre identifiant, une clé de compte et l’historique fictif. Cette clé n’ouvre aucun portefeuille.</p>
+<button id="dl">Télécharger mon compte</button> <label class="m">Restaurer : <input type="file" id="up" accept=".json"></label></section>
+<script>
+const $=id=>document.getElementById(id),FEE=.001,STOP=.02;
+const avg=a=>a.reduce((s,x)=>s+x,0)/a.length;
+const S={
+"Moyennes 9/21":(c,i)=>avg(c.slice(i-8,i+1))>avg(c.slice(i-20,i+1))?1:-1,
+"Tendance 20/50":(c,i)=>avg(c.slice(i-19,i+1))>avg(c.slice(i-49,i+1))?1:-1,
+"Cassure 30 min":(c,i)=>c[i]>Math.max(...c.slice(i-30,i))?1:c[i]<Math.min(...c.slice(i-15,i))?-1:0,
+"Retour RSI 14":(c,i)=>{let g=0,l=0;for(let k=i-13;k<=i;k++){const d=c[k]-c[k-1];d>0?g+=d:l-=d}const r=100*g/(g+l||1);return r<30?1:r>55?-1:0}};
+const rand=n=>Array.from(crypto.getRandomValues(new Uint8Array(n)),b=>b.toString(16).padStart(2,"0")).join("");
+const fresh=()=>({cash:1000,qty:0,cost:0,entry:0,last:0,trades:[],curve:[1000]});
+const allowedPairs=['BTCUSDT','ETHUSDT','SOLUSDT'];
+const cleanNum=(v,f=0)=>Number.isFinite(Number(v))?Number(v):f;
+function normaliseAccount(d={}){
+ const cleanTrades=Array.isArray(d.trades)?d.trades.slice(0,500).filter(t=>t&&typeof t==='object').map(t=>({t:cleanNum(t.t,Date.now()),type:t.type==='Achat'?'Achat':'Vente',p:cleanNum(t.p),...(t.res===undefined?{}:{res:cleanNum(t.res)})})):[];
+ const curve=Array.isArray(d.curve)?d.curve.map(v=>cleanNum(v,NaN)).filter(Number.isFinite).slice(-500):[1000];
+ return {id:/^CPT-[0-9a-f]{8}$/i.test(String(d.id||''))?String(d.id):'CPT-'+rand(4),pair:allowedPairs.includes(d.pair)?d.pair:'BTCUSDT',strat:Object.prototype.hasOwnProperty.call(S,d.strat)?d.strat:'Moyennes 9/21',run:false,cash:Math.max(0,cleanNum(d.cash,1000)),qty:Math.max(0,cleanNum(d.qty)),cost:Math.max(0,cleanNum(d.cost)),entry:Math.max(0,cleanNum(d.entry)),last:cleanNum(d.last),trades:cleanTrades,curve:curve.length?curve:[1000]};
+}
+let A=normaliseAccount({pair:'BTCUSDT',strat:'Moyennes 9/21',...fresh()}),K=[],me='',pending='',busy=false;
+try{A=normaliseAccount(JSON.parse(localStorage.getItem('comptoir')||'{}'))}catch(e){A=normaliseAccount()}
+const save=()=>{try{localStorage.setItem('comptoir',JSON.stringify(normaliseAccount(A)))}catch(e){}};
+function step(a,c,i,name,t){
+ const p=c[i],s=S[name](c,i);
+ if(a.qty&&(s<0||p<a.entry*(1-STOP))){const v=a.qty*p*(1-FEE);a.trades.unshift({t,type:"Vente",p,res:v-a.cost});a.cash=v;a.qty=0}
+ else if(!a.qty&&s>0){a.cost=a.cash;a.qty=a.cash*(1-FEE)/p;a.entry=p;a.cash=0;a.trades.unshift({t,type:"Achat",p})}
+ a.curve.push(a.cash+a.qty*p);if(a.curve.length>500)a.curve.shift()}
+async function tick(){
+ if(busy)return;busy=true;const pair=A.pair;
+ try{
+  const r=await fetch(`https://api.binance.com/api/v3/klines?symbol=${pair}&interval=1m&limit=1000`);if(!r.ok)throw 0;
+  const d=(await r.json()).filter(k=>k[6]<Date.now());
+  if(pair!==A.pair)return;K=d;const c=d.map(k=>+k[4]);
+  if(A.run){if(!A.last)A.last=d[d.length-2][6];for(let i=50;i<d.length;i++)if(d[i][6]>A.last){step(A,c,i,A.strat,d[i][6]);A.last=d[i][6]}save()}
+  draw(c);library(c)
+ }catch(e){$("info").textContent="Prix indisponibles. Vérifiez la connexion ; nouvel essai dans 15 s."}
+ finally{busy=false}}
+function draw(c){
+ const p=c[c.length-1],eq=A.cash+A.qty*p;
+ $("eq").textContent=eq.toFixed(2)+" USDT fictifs";$("eq").className=eq<1000?"bad":"";
+ $("info").textContent=`${A.pair} : ${p} · ${A.run?"en marche":"à l’arrêt"} · ${A.qty?"position ouverte":"hors marché"}`;
+ $("run").textContent=A.run?"Arrêter":"Démarrer";
+ const lo=Math.min(...A.curve),h=Math.max(...A.curve)-lo||1;
+ $("line").setAttribute("points",A.curve.map((v,i)=>`${i*300/Math.max(A.curve.length-1,1)},${95-(v-lo)/h*90}`).join(" "));
+ $("trades").innerHTML="<tr><th>Ordre</th><th>Prix</th><th>Résultat</th></tr>"+A.trades.slice(0,8).map(x=>`<tr><td>${x.type==="Achat"?"Achat":"Vente"} ${new Date(+x.t).toLocaleTimeString("fr")}</td><td>${+x.p}</td><td class="${x.res<0?"bad":""}">${x.res==null?"":(+x.res).toFixed(2)}</td></tr>`).join("")}
+function library(c){
+ $("lib").innerHTML="<tr><th>Stratégie</th><th>Net</th><th>Ventes</th><th>Gagnantes</th></tr>"+Object.keys(S).map(n=>{
+  const a=fresh();for(let i=50;i<c.length;i++)step(a,c,i,n,0);
+  const net=(a.curve.at(-1)/1000-1)*100,v=a.trades.filter(x=>x.res!=null),w=v.filter(x=>x.res>0).length;
+  return `<tr><td>${n}</td><td class="${net<0?"bad":""}">${net.toFixed(2)} %</td><td>${v.length}</td><td>${w}</td></tr>`}).join("")}
+Object.keys(S).forEach(n=>$("strat").add(new Option(n)));
+const sync=()=>{if(!S[A.strat])A.strat="Moyennes 9/21";$("strat").value=A.strat;$("pair").value=A.pair};sync();
+function restart(){Object.assign(A,fresh(),{run:false,pair:$("pair").value,strat:$("strat").value});save();tick()}
+$("pair").onchange=$("strat").onchange=$("reset").onclick=restart;
+$("run").onclick=()=>{A.run=!A.run;A.last=0;save();tick()};
+$("dl").onclick=()=>{const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([JSON.stringify(A,null,1)],{type:"application/json"}));a.download=A.id+".json";a.click()};
+$("up").onchange=async e=>{try{const d=JSON.parse(await e.target.files[0].text());if(!/^CPT-[0-9a-f]{8}$/.test(d.id)||!Array.isArray(d.trades)||!Array.isArray(d.curve))throw 0;A=normaliseAccount(d);sync();save();tick()}catch(x){alert("Ce fichier n’est pas un compte Comptoir.")}};
+const say=(t,bad)=>{$("msg").textContent=t;$("msg").className=bad?"bad":""};
+function clear(){pending="";$("send").textContent="Vérifier le transfert"}
+$("connect").onclick=async()=>{if(!window.ethereum)return say("Aucun portefeuille détecté. Ouvrez la page en HTTPS dans le navigateur de MetaMask.",1);
+ try{me=(await ethereum.request({method:"eth_requestAccounts"}))[0];const chain=await ethereum.request({method:"eth_chainId"});$("acct").textContent=me+(chain==="0x1"?" · réseau principal":" · réseau "+chain);say("")}catch(e){say("Connexion refusée.",1)}};
+if(window.ethereum&&ethereum.on){ethereum.on("accountsChanged",()=>{me="";$("acct").textContent="Reconnectez le portefeuille";clear()});ethereum.on("chainChanged",()=>{me="";$("acct").textContent="Reconnectez le portefeuille";clear()})}
+$("copy").onclick=async()=>{if(!me)return say("Connectez d’abord le portefeuille.",1);try{await navigator.clipboard.writeText(me);say("Adresse copiée.")}catch(e){say("Copiez l’adresse affichée ci-dessus.")}};
+$("to").oninput=$("amt").oninput=clear;
+$("send").onclick=async()=>{const to=$("to").value.trim(),m=$("amt").value.trim().replace(",",".").match(/^(\d+)(?:\.(\d{1,18}))?$/);
+ if(!me)return say("Connectez d’abord le portefeuille.",1);
+ const liveChain=await ethereum.request({method:"eth_chainId"});if(liveChain!=="0x1")return say("Réseau incorrect : sélectionnez Ethereum Mainnet (chainId 0x1) avant tout envoi.",1);
+ if(!/^0x[0-9a-fA-F]{40}$/.test(to))return say("Adresse invalide.",1);
+ const wei=m?BigInt(m[1])*10n**18n+BigInt((m[2]||"").padEnd(18,"0")):0n;if(!wei)return say("Montant invalide.",1);
+ const sig=to+"|"+wei;if(pending!==sig){pending=sig;$("send").textContent="Confirmer l’envoi";return say(`Envoyer ${$("amt").value} ETH à ${to} ? Irréversible.`)}
+ clear();try{const h=await ethereum.request({method:"eth_sendTransaction",params:[{from:me,to,value:"0x"+wei.toString(16)}]});say("Envoyé, en attente de validation. Transaction : "+h)}catch(e){say("Transfert annulé ou refusé par le portefeuille.",1)}};
+const AD=[
+["Français",["commerce","artisanat","restauration","tourisme","immobilier","transport","santé","éducation","agriculture","numérique"],"Professionnels du secteur %s : découvrez Comptoir, pour tester des stratégies en trading fictif et envoyer des ETH depuis votre portefeuille. Aucun gain promis."],
+["English",["retail","crafts","hospitality","tourism","real estate","transport","health","education","farming","tech"],"Working in %s? Try Comptoir: test strategies with paper trading and send ETH from your own wallet. No profit is promised."],
+["Español",["comercio","artesanía","hostelería","turismo","inmobiliaria","transporte","salud","educación","agricultura","tecnología"],"¿Trabajas en %s? Prueba Comptoir: estrategias con trading simulado y envío de ETH desde tu cartera. No se prometen ganancias."]];
+const S47=["Vous cherchez un article (%s) ? Stratégie 47 compare des offres et prépare une proposition. Vérifiez prix et disponibilité avant tout achat.","Looking for something in %s? Stratégie 47 compares offers and prepares a proposal. Check price and availability before buying.","¿Buscas un artículo de %s? Stratégie 47 compara ofertas y prepara una propuesta. Verifica precio y disponibilidad antes de comprar."];
+const pick=n=>Math.floor(Math.random()*n);let timer=0;
+function ad(){const i=pick(AD.length),list=AD[i][1],txt=$("what").value==="s"?S47[i]:AD[i][2],u=$("url").value.trim(),t=txt.replace("%s",list[pick(list.length)])+(u?" "+u:"");
+ $("ad").textContent=t;const e=encodeURIComponent;
+ const L={WhatsApp:"https://wa.me/?text="+e(t),X:"https://twitter.com/intent/tweet?text="+e(t),Email:"mailto:?subject="+e($("what").value==="s"?"Stratégie 47":"Comptoir")+"&body="+e(t)};
+ if(u){L.Telegram="https://t.me/share/url?url="+e(u)+"&text="+e(t);L.LinkedIn="https://www.linkedin.com/sharing/share-offsite/?url="+e(u)}
+ $("share").innerHTML=Object.entries(L).map(([n,l])=>`<a style="color:var(--acc);margin-right:14px" target="_blank" rel="noopener" href="${l}">${n}</a>`).join("")}
+$("gen").onclick=$("what").onchange=ad;
+$("auto").onclick=()=>{if(timer){clearInterval(timer);timer=0}else{ad();timer=setInterval(ad,30000)}$("auto").textContent=timer?"Arrêter le tirage auto":"Lancer le tirage auto"};
+ad();
+tick();setInterval(tick,15000);
+</script><footer class="sales-foot"><span>SPIN Global · Karim El Brirchi</span><span><a href="mentions-legales.html">Mentions légales</a> · <a href="conditions-vente.html">CGV</a> · <a href="confidentialite.html">Confidentialité</a></span></footer>
+<script src="site-config.js" defer></script><script src="sales.js" defer></script>
+</body></html>

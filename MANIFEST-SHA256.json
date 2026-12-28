@@ -1,0 +1,23 @@
+{
+  ".github/dependabot.yml": "e49b0bad89c4caf2a07bb3fa625ff431977115a81a39b455061e96534be291a0",
+  ".github/workflows/pages.yml": "f092822b8f8fd0b7b9d6e42b1ba64d803ec46c935b169307bb48db9a632031dd",
+  ".gitignore": "be477d4a5d34846903b9f2fb00db296e63a7ee0460d0d5d466a051587f42a35c",
+  ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "README.md": "4ea8a72a2b20c05bf98f07ee44beb341da45c1ce1aae95c3f2f9b388dc3704c2",
+  "SECURITY.md": "26fde6f7ed634a61abc449bd0111b99dd84bbb02e9e893c2835919766f5db817",
+  "apps/aegis-277.html": "00e446da97157341e142c398f3195199d132124ed42cc7eeb049651558d749c6",
+  "apps/crypto-cal1.html": "03dff7206c302451143ea6242fb2829f429ce0399a733fa9b182f4ce1c4370b2",
+  "apps/p7iconnect.html": "e6d2a8971a1dec36d81e5d907f971470d31e46f21ff54808f9664006676d8413",
+  "apps/quantum-pro.html": "51e92c3f1322c81ca08e3ddd7a814e25d1d9040c9207c3c4270df67c7952aeb1",
+  "apps/strategie-47.html": "5be3c9a93e9efbc6fdfb6ff6f35c6866011d42e37f5205dded0550d4088bdc21",
+  "apps/trading-strategy-47.html": "ea673f7d511081a4d9a17cec2d8d2d83881c6896f11ea1a9617dcc93f32c1c5a",
+  "conditions-vente.html": "a1b1041b8e12008a1519ac57d0c29b083dfba1e06b0124dfa4f0903988335edc",
+  "confidentialite.html": "3d84a1fefc66109e06b95255372ec94c2a0800dc61c31d4bc801c802aedb9f05",
+  "index.html": "d29d5272a3290ee98fd06eb74a1c9f6ecdf8bcad4753eb5f761b7c67323d840c",
+  "mentions-legales.html": "372f056011a88059e14a9e8f07b0d12586f68dd66382460aaa6a5179f44d78b4",
+  "publish.ps1": "47b61446ee1cd449869384aa0fce76af8fb0a97032b8ce7b724ab829f03f1959",
+  "robots.txt": "9f5df56aa4d4adb16dd2fcb87d341d57d811bd619b4634afb6bf7f55c6377a39",
+  "sales.js": "ae6d89a03655dbdacfe9eec946765ba6a363831c6d7dab08c2321690588acd4d",
+  "site-config.js": "e45c26eb367f75b855ef38fc05071ff3c4f1984da77ab4d4ff312feccc04cf57",
+  "sitemap.xml": "f1a00719c3f34060bc05628777413da041f3115328b9243768673e94d3019d5d"
+}
